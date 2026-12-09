@@ -1,0 +1,9 @@
+C:\Users\MARMARA\Desktop\AracKiralamaOtomasyonu\AracKiralamaOtomasyonu\bin\Debug\AracKiralamaOtomasyonu.exe.config
+C:\Users\MARMARA\Desktop\AracKiralamaOtomasyonu\AracKiralamaOtomasyonu\bin\Debug\AracKiralamaOtomasyonu.exe
+C:\Users\MARMARA\Desktop\AracKiralamaOtomasyonu\AracKiralamaOtomasyonu\bin\Debug\AracKiralamaOtomasyonu.pdb
+C:\Users\MARMARA\Desktop\AracKiralamaOtomasyonu\AracKiralamaOtomasyonu\obj\Debug\AracKiralamaOtomasyonu.csproj.AssemblyReference.cache
+C:\Users\MARMARA\Desktop\AracKiralamaOtomasyonu\AracKiralamaOtomasyonu\obj\Debug\AracKiralamaOtomasyonu.csproj.CoreCompileInputs.cache
+C:\Users\MARMARA\Desktop\AracKiralamaOtomasyonu\AracKiralamaOtomasyonu\obj\Debug\AracKiralamaOtomasyonu.exe
+C:\Users\MARMARA\Desktop\AracKiralamaOtomasyonu\AracKiralamaOtomasyonu\obj\Debug\AracKiralamaOtomasyonu.pdb
+C:\Users\MARMARA\Desktop\AracKiralamaOtomasyonu\AracKiralamaOtomasyonu\obj\Debug\AracKiralamaOtomasyonu.Form1.resources
+C:\Users\MARMARA\Desktop\AracKiralamaOtomasyonu\AracKiralamaOtomasyonu\obj\Debug\AracKiralamaOtomasyonu.csproj.GenerateResource.cache
